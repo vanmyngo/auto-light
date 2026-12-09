@@ -1,17 +1,18 @@
 # Ambient Night Light
-Temperature-triggered RGB light that adapts to daylight. Arduino Uno + Vilros kit parts.
-
-Status: **v0.2**
+Temperature-triggered RGB light that adapts to daylight.
 
 ## Behavior
-| Daylight | Triggered? | LED |
+| Ambient Light | Triggered? | LED |
 |---|---|---|
-| Sunlight | Yes | Off |
-| Sunlight | No | Off |
-| No sunlight | Yes | On |
-| No sunlight | No | Off |
+| Day | Yes | Off |
+| Day | No | Off |
+| Dusk | Yes | On, bright/neutral white |
+| Dusk | No | Off |
+| Dark | Yes | On, warm white |
+| Dark | No | Off |
 
-**Triggered:** when temperature sensor reading is above 90F *(see [requirements](docs/requirements.md) R1).*
+
+*Triggered: (see [requirements](docs/requirements.md) R1).*
 
 ## Docs
 - [Requirements](docs/requirements.md)

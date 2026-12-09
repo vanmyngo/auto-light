@@ -1,12 +1,14 @@
 # Requirements
-Version: **0.2**
+Version: **0.3**
 
 ## Functional requirements
 | ID | Requirement |
 | --- | --- |
-| R1 | Trigger when temperature is above 90F. |
-| R2 | LED stays on for a hold time after trigger. |
-| R3 | LED brightness depend on photocell. More light, less bright. |
+| R1 | Trigger when temperature rises &ge; 1&#176;C above the 60s baseline. |
+| R2 | LED stays on for a hold time after the latest trigger (15s testing, TBD), then turns off. |
+| R3 | Daylight = LED off regardless of trigger. |
+| R4 | Dusk + triggered = bright white LED. |
+| R5 | Dark + triggered = warm white LED. |
 
 ## Constraints
 | ID | Requirement | Rationale |
